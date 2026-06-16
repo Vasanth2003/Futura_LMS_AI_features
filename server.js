@@ -41,7 +41,7 @@ app.use((err, req, res, _next) => {
   res.status(500).json({ success: false, error: "Internal server error", message: err.message });
 });
 
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 4000;
 app.listen(PORT, () => {
   console.log(`AI LMS API running on ${PORT}`);
   console.log(`API Key auth: ${process.env.API_KEY ? "Correct Key" : "Wrong Key"}`);
